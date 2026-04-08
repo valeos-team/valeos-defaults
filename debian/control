@@ -1,0 +1,13 @@
+Source: valeos-defaults
+Section: misc
+Priority: optional
+Maintainer: Mason Back <masonleeback@gmail.com>
+Standards-Version: 4.7.4.1
+Build-Depends: debhelper-compat (= 13)
+Rules-Requires-Root: no
+
+Package: valeos-defaults
+Architecture: all
+Depends: ${misc:Depends}
+Description: default shell and system settings for valeOS
+ Minimal defaults package for valeOS.
